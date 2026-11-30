@@ -15,4 +15,4 @@ permissions:
 
 jobs:
   build:
-    uses: Neluxx/.github/.github/workflows/datapack-ci.yml@main
+    uses: Neluxx/.github/.github/workflows/datapack-ci.yml@0eb6bea39553aff771438cf79642b6721e6ca60a # main
